@@ -1,0 +1,13 @@
+.ropeproject
+__pycache__
+*.pyc
+sources
+temp
+report.txt
+report.yml
+report.json
+tern.log
+cache.yml
+vagrant/.*
+.tox
+.coverage
