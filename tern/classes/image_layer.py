@@ -79,7 +79,9 @@ class ImageLayer:
         return self.__packages
 
     @property
+    @property
     def files(self):
+        """TODO: Implement this function"""
         return self.__files
 
     @property
