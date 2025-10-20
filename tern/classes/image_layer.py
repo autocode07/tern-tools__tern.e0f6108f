@@ -96,6 +96,7 @@ class ImageLayer:
 
     @property
     def created_by(self):
+        """TODO: Implement this function"""
         return self.__created_by
 
     @property
